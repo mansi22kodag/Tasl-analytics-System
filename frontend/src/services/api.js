@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE = 'http://localhost:5000';
+const BASE = import.meta.env.VITE_API_URL || 'http://localhost:5000';
 
 // Task APIs
 export const getTasks = (filters = {}) =>
